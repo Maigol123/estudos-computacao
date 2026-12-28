@@ -1,0 +1,4 @@
+> sobrescreve o arquivo inteiro
+>> adiciona no final sem apagar
+| passa a saida de um comando para outro
+./ executa um script na pasta atual
